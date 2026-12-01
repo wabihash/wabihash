@@ -2,11 +2,11 @@
 
 # Wabi Dagim
 
-### Full-Stack Developer | AI/ML Enthusiast
+### Full-Stack & Mobile Developer | AI/ML Enthusiast
 
-Creating modern full-stack digital experiences powered by clean design, reliable engineering, and practical AI.
+Creating modern web and mobile experiences powered by clean design, reliable engineering, and practical AI.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;AI%2FML+Enthusiast;Building+modern+web+products;Creating+AI-ready+digital+experiences;Designing+clean+and+usable+interfaces" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Full-Stack+%26+Mobile+Developer;AI%2FML+Enthusiast;Building+web+apps+and+Flutter+apps;Creating+AI-ready+digital+experiences;Designing+clean+and+usable+interfaces" alt="Typing SVG" />
 
 </div>
 
@@ -14,9 +14,9 @@ Creating modern full-stack digital experiences powered by clean design, reliable
 
 ## 🧠 About Me
 
-I build modern full-stack products, including AI-powered web apps, responsive dashboards, social platforms, and productivity tools.
+I build full-stack and mobile products, including AI-powered apps, responsive dashboards, social platforms, and productivity tools.
 
-My work combines clean frontend interfaces, reliable backend systems, and practical AI integrations to create fast, scalable, and user-friendly digital experiences.
+My work combines clean frontend and Flutter interfaces, reliable backend systems, and practical AI integrations to create fast, scalable, and user-friendly experiences across devices.
 
 I focus on building products that are not only visually polished, but also functional, well-structured, and ready for real users.
 
@@ -24,9 +24,9 @@ I focus on building products that are not only visually polished, but also funct
 
 ## 🚀 What I Do
 
-- Build responsive frontend interfaces with clean user experience
-- Develop full-stack applications with practical backend logic
-- Create dashboards, web apps, and productivity tools
+- Build responsive web interfaces and cross-platform mobile apps with Flutter
+- Develop full-stack applications with practical backend logic and APIs
+- Create dashboards and productivity tools
 - Integrate AI features where they add real product value
 - Design structured digital products that are usable beyond landing-page visuals
 
@@ -36,34 +36,37 @@ I focus on building products that are not only visually polished, but also funct
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,mongodb,mysql,tailwind,bootstrap,figma,git,github,vscode" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,flutter,dart,nodejs,python,mongodb,mysql,tailwind,bootstrap,figma,git,github,vscode" alt="Tech Stack" />
 
 </div>
 
 ### Core Skills
 
-`React` · `Next.js` · `TypeScript` · `JavaScript` · `Node.js` · `Python` · `SQL` · `MongoDB` · `Tailwind CSS` · `Bootstrap` · `Figma` · `AI/ML`
+`React` · `Next.js` · `TypeScript` · `JavaScript` · `Flutter` · `Dart` · `Node.js` · `Python` · `SQL` · `MongoDB` · `Tailwind CSS` · `Bootstrap` · `Figma` · `AI/ML`
 
 ---
 
-## 🚀 Featured Work
+## 💼 Featured Work
 
-### 🧠 AI-Powered Web Apps
-Building intelligent web experiences that use AI for chat, automation, support, recommendations, and workflow improvement.
+### 🧠 AI-Powered Apps
+Intelligent experiences that use AI for chat, automation, support, recommendations, and workflow improvement.
+
+### 📱 Flutter Mobile Apps
+Smooth, responsive cross-platform apps with intuitive navigation, state management, and real-world utility.
 
 ### 📊 Dashboards & Productivity Tools
-Creating clean, responsive dashboards and tools that help users manage data, tasks, content, and business workflows.
+Clean, responsive tools that help users manage data, tasks, content, and business workflows.
 
-### 🌐 Full-Stack Web Platforms
-Developing modern applications with frontend interfaces, backend logic, database structure, and practical product flows.
+### 🌐 Full-Stack Platforms
+Modern applications with frontend and mobile interfaces, backend logic, database structure, and practical product flows.
 
 ---
 
 ## 🎯 Current Focus
 
-- Building real-world full-stack projects
-- Improving React, Next.js, TypeScript, and backend development
-- Learning practical AI/ML integration for web applications
+- Building real-world full-stack and Flutter projects
+- Deepening mobile development alongside React, Next.js, TypeScript, and backend engineering
+- Learning practical AI/ML integration for web and mobile applications
 - Creating portfolio projects that solve real user problems
 - Preparing for internships, freelance work, and junior developer roles
 
@@ -73,9 +76,8 @@ Developing modern applications with frontend interfaces, backend logic, database
 
 - Internship opportunities
 - Freelance projects
-- Junior frontend developer roles
-- Junior full-stack developer roles
-- AI-powered web product collaborations
+- Junior frontend, mobile, or full-stack developer roles
+- AI-powered product collaborations
 
 ---
 
@@ -108,17 +110,18 @@ Developing modern applications with frontend interfaces, backend logic, database
 ---
 
 ## 💻 Portfolio Snapshot
-
 ```js
 const portfolio = {
   name: "Wabi Dagim",
-  role: "Full-Stack Developer | AI/ML Enthusiast",
-  focus: "AI-ready full-stack digital products",
+  role: "Full-Stack & Mobile Developer | AI/ML Enthusiast",
+  focus: "AI-ready web and Flutter products",
   skills: [
     "React",
     "Next.js",
     "TypeScript",
     "JavaScript",
+    "Flutter",
+    "Dart",
     "Node.js",
     "Python",
     "SQL",
@@ -126,32 +129,25 @@ const portfolio = {
     "Tailwind CSS",
     "Bootstrap",
     "Figma",
-    "AI/ML"
+    "AI/ML",
   ],
 };
 
 console.log(portfolio.skills.join(" | "));
 ```
 
----
-
 ## 🌐 Connect
 
 <div align="center">
 
-<a href="https://github.com/wabihash">
-  <img src="https://img.shields.io/badge/GitHub-wabihash-181717?style=for-the-badge&logo=github" alt="GitHub" />
-</a>
+<a href="https://github.com/wabihash"><img src="https://img.shields.io/badge/GitHub-wabihash-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+
+<!-- Add your other links by uncommenting and filling these in: <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a> <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://t.me/YOUR-HANDLE"><img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a> -->
 
 </div>
-
----
 
 <div align="center">
 
-### “I build digital products that combine clean design, full-stack engineering, and practical AI.”
-
-<img src="https://komarev.com/ghpvc/?username=wabihash&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+"I build digital products that combine clean design, full-stack and mobile engineering, and practical AI."
 
 </div>
-````](#)
