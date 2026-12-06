@@ -80,16 +80,11 @@ Modern applications with frontend and mobile interfaces, backend logic, database
 - AI-powered product collaborations
 
 ---
-
 ## 📈 Contribution Activity
 
-<div align="center">
+**579 contributions in the last 12 months** *(as of Dec 6, 2026; includes private contributions, shown only as a total).* 
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=wabihash&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph" />
-
-</div>
-
----
+[View my contributions on GitHub](https://github.com/wabihash?tab=overview#contributions)
 
 ## 🧩 Profile Summary
 
